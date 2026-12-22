@@ -40,6 +40,10 @@ To install these agents or skills into your own Buda sandbox:
 2. Tell your agent: *"Install the `WeChat Editor` agent from `https://github.com/casperliu7/small-company-agent`"*
 3. Or install a specific skill: *"Install the `wechat-publish-pipeline` skill from `https://github.com/casperliu7/small-company-agent`"*
 
+## Before connecting a live inbox or CRM
+
+Try the [file-only review exercise](docs/agent-preflight.md) in an isolated workspace. It uses four synthetic records to check duplicate events and conflicting updates. The guide also covers handoffs between sessions and estimating the cost of repeated runs.
+
 ## 📝 Adding New Assets
 
 When adding new agents or skills to this repository, please ensure they follow the [Buda Creator Guidelines](https://buda.im/zh-CN/docs/create-skill-repo). Every skill requires a `SKILL.md` file, and every agent requires an `agent.json` manifest.
